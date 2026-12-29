@@ -1,5 +1,5 @@
 module "bucket_a" {
-  source = "github.com/Clip-Money-Inc/terraform-aws-secure-s3-bucket?ref=v1.0.0"
+  source = "github.com/Clip-Money-Inc/terraform-aws-secure-s3-bucket?ref=v1.1.0"
   providers = {
     aws = aws.a
   }
@@ -53,7 +53,7 @@ locals {
 }
 
 module "bucket_b" {
-  source = "github.com/Clip-Money-Inc/terraform-aws-secure-s3-bucket?ref=v1.0.0"
+  source = "github.com/Clip-Money-Inc/terraform-aws-secure-s3-bucket?ref=v1.1.0"
   providers = {
     aws = aws.b
   }
